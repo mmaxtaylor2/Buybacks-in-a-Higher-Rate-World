@@ -8,9 +8,10 @@ https://docs.google.com/spreadsheets/d/1wpA_JO31PK0mlN-kghso2S5RIeTmU9Z_QyFaFlxH
 
 ## At a Glance
 
-*Apple — Buyback Metrics (Buyback Yield vs WACC)*
+![Buyback value test](assets/buyback_value_test.svg)
 
-![Apple Buyback Metrics](assets/apple-buyback-metrics.png)
+- Apple spent **$77.6B** on buybacks in FY2023 while trading about **52% above** the value its free cash flow supports at an 8.47% WACC
+- Intel had negative free cash flow (−$14.3B) and paused buybacks, so the break-even test fails outright
 
 ## Business Question
 At what point do share repurchases stop creating value and begin destroying it when the cost of capital rises — and how should management respond when capital is no longer cheap?
@@ -101,3 +102,6 @@ The primary analytical model is maintained in Google Sheets and linked above.
 
 ### Intel — Scenario Stress Test (Capital Preservation Case)
 ![Intel Scenario Stress Test](assets/intel-scenario-stress-test.png)
+
+### Apple — Buyback Metrics (Buyback Yield vs WACC)
+![Apple Buyback Metrics](assets/apple-buyback-metrics.png)
