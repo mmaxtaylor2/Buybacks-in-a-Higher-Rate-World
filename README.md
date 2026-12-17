@@ -6,6 +6,12 @@ https://docs.google.com/spreadsheets/d/1wpA_JO31PK0mlN-kghso2S5RIeTmU9Z_QyFaFlxH
 
 ---
 
+## At a Glance
+
+*Apple — Buyback Metrics (Buyback Yield vs WACC)*
+
+![Apple Buyback Metrics](assets/apple-buyback-metrics.png)
+
 ## Business Question
 At what point do share repurchases stop creating value and begin destroying it when the cost of capital rises — and how should management respond when capital is no longer cheap?
 
@@ -86,8 +92,6 @@ The primary analytical model is maintained in Google Sheets and linked above.
 
 *Screenshots reflect executive-level outputs used to evaluate capital allocation decisions under a higher-rate environment.*
 
-### Apple — Buyback Metrics (Buyback Yield vs WACC)
-![Apple Buyback Metrics](assets/apple-buyback-metrics.png)
 
 ### Apple — Scenario Stress Test (Rates & Growth Sensitivity)
 ![Apple Scenario Stress Test](assets/apple-scenario-stress-test.png)
