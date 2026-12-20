@@ -1,30 +1,31 @@
 # Buybacks in a Higher-Rate World
 
-Tests whether share buybacks still create value once the cost of capital rises, using Apple and Intel as contrasting cases.
+**Skills:** Google Sheets · WACC · free cash flow valuation · capital allocation · scenario analysis
+
+Buybacks only create value if the company is buying its stock for less than it's worth. I wanted to test that once rates went up, using Apple (huge buybacks) and Intel (buybacks paused) as opposite cases.
 
 **Model (Google Sheets, view only):** [open the model](https://docs.google.com/spreadsheets/d/1wpA_JO31PK0mlN-kghso2S5RIeTmU9Z_QyFaFlxHB9w/edit?usp=sharing)
 
 ![Buyback value test](assets/buyback_value_test.svg)
 
-## Results
-
-- **Apple spent $77.6B on buybacks in FY2023** while trading about **52% above** the value its free cash flow supports at an 8.47% WACC ($2.54T market cap vs. a $1.67T break-even value)
-- **Buybacks still fail under stress:** at +200 bps rates and lower growth, the break-even value drops to $1.11T
+**What I found**
+- **Apple spent $77.6B on buybacks in FY2023** while its market cap ($2.54T) sat about 52% above the value its free cash flow supports at an 8.47% WACC ($1.67T)
+- **The gap gets wider under stress.** With rates 200 bps higher the break-even value falls to $1.25T, and with higher rates plus lower growth it falls to $1.11T
 - **Intel had negative free cash flow (−$14.3B)** and paused buybacks, so it fails the test outright
-- **Bottom line:** at these prices, reinvestment beats buybacks for Apple, and capital preservation is the rational call for Intel
+- At these prices, reinvesting looks better than buybacks for Apple, and holding onto cash makes sense for Intel
 
-## How It Works
+**How it works:** I built a WACC for each company, then found the break-even value: free cash flow ÷ (WACC − growth). That's the market cap where buybacks just earn the cost of capital. The stress tests add +100 and +200 bps to rates, cut long-term growth, and combine the two.
 
-1. **WACC:** built for each company from a 10Y rate, equity risk premium, cost of debt and target weights
-2. **Break-even value:** free cash flow ÷ (WACC − growth). This is the market cap at which buybacks just earn the cost of capital
-3. **Stress tests:** +100/+200 bps rates, lower terminal growth, and both together
-4. **Alternatives:** debt paydown, capex/R&D, M&A and dividends, each compared against WACC
+**Notes:** the executive summary is in `memo/` and the full framework is in [METHODOLOGY.md](METHODOLOGY.md).
 
-## Files
+## Pipeline
 
+```mermaid
+flowchart LR
+    S0["10-K data<br/>FCF, buybacks, shares"]
+    S1["WACC build"]
+    S2["Break-even value<br/>FCF ÷ (WACC − g)"]
+    S3["Rate and growth<br/>stress tests"]
+    S4["Buyback vs.<br/>alternatives"]
+    S0 --> S1 --> S2 --> S3 --> S4
 ```
-memo/      executive summary
-assets/    headline chart and model screenshots
-```
-
-Full framework and screenshots: [METHODOLOGY.md](METHODOLOGY.md)
