@@ -2,6 +2,8 @@
 
 **Skills:** Google Sheets · WACC · free cash flow valuation · capital allocation · scenario analysis
 
+**Keywords:** Capital allocation · Cost of capital (WACC) · Valuation · Free cash flow · Scenario analysis
+
 Buybacks only create value if the company is buying its stock for less than it's worth. I wanted to test that once rates went up, using Apple (huge buybacks) and Intel (buybacks paused) as opposite cases.
 
 **Model (Google Sheets, view only):** [open the model](https://docs.google.com/spreadsheets/d/1wpA_JO31PK0mlN-kghso2S5RIeTmU9Z_QyFaFlxHB9w/edit?usp=sharing)
